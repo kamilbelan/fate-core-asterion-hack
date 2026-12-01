@@ -7,10 +7,35 @@ Aplikace/hack/port ramce Fate Core na nase hrani na Asterionu. Toto je jen repoz
 ## Nevymysleno & nenapsano
 > zname nedostatky, jez je dosud nejsou nijak postihnuty
 
+### Dovednosti
+
+#### Pozornost
+- kdy se da pouzit Pozornost k obrane?
+- kdy se pouziva Pozornost a kdy Vysetrovani?
+
+#### Vysetrovani
+- kdy se pouziva Pozornost a kdy Vysetrovani?
+
+### Triky
+
+#### Rasove triky
+- pridat rasove triky
+- [ ] elf
+- [ ] trpaslik
+- [ ] skritek
+- [ ] hobit
+- [ ] hevren
+- [ ] clovek
+- [ ] kroll
+
 ### Povolani
 
+#### Carodej
+- [ ] popsat trik *Magicky pomocnik* a vymyslet fungovani pomocniku: dovednosti, vydrz, triky,...
+- [ ] promyslet hodnoceni zbrane utoku jako *Ohniva koule, Mentalni uder*
+
 #### Knez
-- alfa verze v pravidlech
+- [ ] napsat alfa verzi do pravidel
 - [ ] uvest priklady pouziti
 - [ ] dopsat pomocniky
 
@@ -19,6 +44,11 @@ Aplikace/hack/port ramce Fate Core na nase hrani na Asterionu. Toto je jen repoz
 - alchymie *neni* zvlastni dovednost
 - [x] alchymie je soucasti dovednosti *Magicke predmety*
 - [ ] napsat pokrocile triky na *Magicke predmety* (**Mistr nejakych lektvaru** apod.)
+- [ ] sepsat alespon prehledove, jake lektvary mohou existovat maji jakou obtiznost (pro inspiraci i
+zacatecniky)
+-[ ] promyslet mechaniku magickych surovin: jsou to resource stresy jako u Remesel?
+- [ ] promyslet mechaniku ziskavani vyhod na vareni: jak pomaha laborator, jak skodi improvizovane
+podminky a kdy uz to ani neni mozne
 
 #### Theurg
 - theurgie *neni* zvlastni dovednost
@@ -28,6 +58,13 @@ Aplikace/hack/port ramce Fate Core na nase hrani na Asterionu. Toto je jen repoz
 ### Vylepsovani postav
 - [x] neco jako pyramida funguje... 
 - [ ] ale neni rozbita?
+
+### Hordy
+- [ ] udelat port *Fate: Systemove nastroje*
+- [ ] vymyslet vydrz: stresy a nasledky
+- [ ] vymyslet dovednosti a tymove usili
+- [ ] vymyslet triky
+- [ ] vymyslet vydrz zbrani a zbroji
 
 ----
 
