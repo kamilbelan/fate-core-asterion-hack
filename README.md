@@ -7,6 +7,10 @@ Aplikace/hack/port ramce Fate Core na nase hrani na Asterionu. Toto je jen repoz
 ## Nevymysleno & nenapsano
 > zname nedostatky, jez je dosud nejsou nijak postihnuty
 
+### Akce
+- akce utok a Tymove usili
+- AoE damage a multitarget efekty
+
 ### Dovednosti
 
 #### Pozornost
